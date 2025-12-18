@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nykaa Offers Page</title>
+
+<style>
+
+
+/* ===== CATEGORY BAR ===== */
+.category-bar{
+     margin-top: 120px; /* 50px top-bar + 70px navbar */
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    padding:14px;
+    border-bottom:1px solid #ddd;
+    font-size:15px;
+
+}
+
+.category-bar a{
+    text-decoration:none;
+    color:#666;
+}
+
+.category-bar .offers{
+    background:#ff2e8b;
+    color:#fff;
+    padding:4px 10px;
+    border-radius:6px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+/* ===== BANNER IMAGES ===== */
+.banner img{
+    width:100%;
+    display:block;
+}
+
+/* ===== SECTION ===== */
+.section{
+    background:#fff;
+    padding:20px 30px;
+    margin-top:10px;
+}
+
+.section-title{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+/* ===== GRID ===== */
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.grid img{
+    width:100%;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.grid img:hover{
+    transform:scale(1.02);
+}
+
+
+
+/* ===== SECTION TITLE ===== */
+.section-title{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+/* ===== CARD CONTAINER ===== */
+.cards{
+    display:flex;
+    gap:25px;
+}
+
+/* ===== SINGLE CARD ===== */
+.card{
+    width:220px;
+}
+
+/* IMAGE BOX */
+.card-img{
+    background: white;
+    border-radius:14px;
+    padding:10px;
+    height:240px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.card-img img{
+    max-width:100%;
+    max-height:100%;
+}
+
+/* TEXT CONTENT */
+.card h3{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:700;
+}
+
+.card p{
+    color:#555;
+    font-size:16px;
+    margin-top:4px;
+}
+
+
+
+/* ===== TOP PINK BAR ===== */
+.top-bar {
+    background-image: url("https://images-static.naikaa.com/media/wysiwyg/2021/common-strip.jpg");
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 1000;
+   
+      
+}
+.top-bar :hover {
+    color: white;   /* Nykaa pink */
+}
+
+.top-bar span {
+    font-weight: 600;
+}
+
+.top-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.top-links i {
+    margin-right: 6px;
+}
+
+/* ===== MAIN NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 50px;          /* height of top-bar */
+  left: 0px;
+  width: 100%;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 0 40px;
+  z-index: 999;
+}
+
+/* LOGO */
+.logo {
+  margin-right: 10px;
+}
+.logo img {
+  width: 90px;      /* increase size */
+  height: auto; 
+    
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap: 25px;
+    
+}
+.menu a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+.menu a:hover {
+    color: #fc2779;   /* Nykaa pink */
+}
+
+.search-box {
+    width: 420px;          /* ✅ controlled width */
+    display: flex;
+    align-items: center;
+    background-color: whitesmoke;
+    padding: 10px 15px;
+    border-radius: px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+/* RIGHT ACTIONS */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.signin-btn {
+    background-color: #fc2779;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.actions i {
+    font-size: 20px;
+}
+.image-container{
+    display: flex;
+    gap: 30px;
+}
+
+.image-container img{
+    width: 30%;
+    height: 50%;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+.offer-card{
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+
+}
+.offer-card img{
+  width: 30%;
+  height: 30%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+.discount img{
+  width: 100%;
+  height: 100%;
+  display: sticky;
+  object-fit: cover;
+}
+.skincare{
+  display: flex;
+  gap: 20px;
+}
+.skincare img{
+  width: 15%;
+  height: 10%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+ 
+}
+
+.bag{
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+
+}
+.bag img{
+  width: 30%;
+  height: 30%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+
+}
+.appliances{
+  display: flex;
+  gap: 20px;
+  padding: 5px;
+  padding-left: 5px;
+}
+.appliances img{
+  width: 15%;
+  height: 10%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+
+}
+.save img{
+  width: 100%;      /* increase size */
+  height: auto;
+
+}
+
+
+    /* FOOTER STRIP */
+    .footer-strip {
+      background: #3f454a;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 60px;
+    }
+
+    .footer-box {
+      width: 33%;
+    }
+
+    .footer-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* EMAIL SECTION */
+    .email-box {
+      display: flex;
+      gap: 10px;
+    }
+
+    .email-box input {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #ccc;
+      color: #fff;
+      padding: 8px;
+      width: 220px;
+      outline: none;
+    }
+
+    .email-box input::placeholder {
+      color: #ccc;
+    }
+
+    .email-box button {
+      background: transparent;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 8px 18px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* CENTER SECTION */
+    .center {
+      text-align: center;
+    }
+
+    .app-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .app-buttons img {
+      height: 40px;
+    }
+
+    /* RIGHT SECTION */
+    .right {
+      text-align: right;
+    }
+
+    .phone {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    .time {
+      font-size: 13px;
+      color: #ccc;
+      margin-top: 4px;
+    }
+    
+
+
+  /* FOOTER */
+  .footer {
+    background-color: gray;
+    padding: 50px 80px;
+    color: #fff;
+  }
+
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .footer-column {
+    width: 18%;
+  }
+
+  .logo {
+    font-size: 28px;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+
+  .footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .footer-column ul {
+    list-style: none;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .footer-column ul li:hover {
+    text-decoration: underline;
+  }
+  
+
+
+/* ---------- ICON INFO ROW ---------- */
+.info-row{
+  background:#fff;
+  padding:40px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  flex-wrap:wrap;
+}
+
+.info-box{
+  display:flex;
+  gap:15px;
+  max-width:220px;
+}
+
+.info-icon{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:#e80071;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+}
+
+.info-box h4{
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+.info-box p{
+  font-size:13px;
+  color:#555;
+}
+
+/* ---------- SOCIAL ---------- */
+.social{
+  text-align:center;
+}
+
+.social p{
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+.social i{
+  font-size:18px;
+  margin:0 8px;
+  color:#333;
+  cursor:pointer;
+}
+
+/* ---------- PINK BAR ---------- */
+.policy-bar{
+  background:#e80071;
+  color:#fff;
+  text-align:center;
+  padding:25px 10px;
+}
+
+.policy-links{
+  margin-bottom:10px;
+}
+
+.policy-links a{
+  color:#fff;
+  text-decoration:none;
+  margin:0 15px;
+  font-size:14px;
+}
+
+/* ---------- POPULAR LINKS ---------- */
+.popular{
+  background:#f2f2f2;
+  padding:35px 80px;
+  color:#777;
+  font-size:14px;
+  line-height:1.7;
+}
+
+.popular h4{
+  margin-bottom:10px;
+  color:#555;
+}
+
+/* ---------- CHAT BUTTON ---------- */
+.chat{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#fff;
+  border-radius:30px;
+  padding:12px 18px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+}
+.chat i{
+  color:#e80071;
+  font-size:18px;
+}
+
+/* ---------- ICON INFO ROW ---------- */
+.info-row{
+  background:#fff;
+  padding:40px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  flex-wrap:wrap;
+}
+
+.info-box{
+  display:flex;
+  gap:15px;
+  max-width:220px;
+}
+
+.info-icon{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  background:#e80071;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:20px;
+}
+
+.info-box h4{
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+.info-box p{
+  font-size:13px;
+  color:#555;
+}
+
+/* ---------- SOCIAL ---------- */
+.social{
+  text-align:center;
+}
+
+.social p{
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+.social i{
+  font-size:18px;
+  margin:0 8px;
+  color:#333;
+  cursor:pointer;
+}
+
+/* ---------- PINK BAR ---------- */
+.policy-bar{
+  background:#e80071;
+  color:#fff;
+  text-align:center;
+  padding:25px 10px;
+}
+
+.policy-links{
+  margin-bottom:10px;
+}
+
+.policy-links a{
+  color:#fff;
+  text-decoration:none;
+  margin:0 15px;
+  font-size:14px;
+}
+
+/* ---------- POPULAR LINKS ---------- */
+.popular{
+  background:#f2f2f2;
+  padding:35px 80px;
+  color:#777;
+  font-size:14px;
+  line-height:1.7;
+}
+
+.popular h4{
+  margin-bottom:10px;
+  color:#555;
+}
+
+/* ---------- CHAT BUTTON ---------- */
+.chat{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#fff;
+  border-radius:30px;
+  padding:12px 18px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.15);
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+}
+.chat i{
+  color:#e80071;
+  font-size:18px;
+}
+/* FINAL FIX */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    width:100%;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+
+
+
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- TOP BAR -->
+<div class="top-bar">
+  
+  
+    <span>BEAUTY BONANZA Get Your Amazing Deals!</span>
+    <div class="top-links">
+        <div><i class="fa-solid fa-mobile-screen"></i>Get App</div>
+        <div><i class="fa-solid fa-location-dot"></i>Store & Events</div>
+        <div><i class="fa-solid fa-gift"></i>Gift Card</div>
+        <div><i class="fa-regular fa-circle-question"></i>Help</div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  
+
+    <!-- LOGO -->
+    <div class="logo">
+       <a href="">
+            <img src="https://pnghdpro.com/wp-content/themes/pnghdpro/download/social-media-and-brands/nykaa-logo-hd.png" width="50" height="50" alt="">
+            </a>
+    </div>
+
+    <!-- MENU -->
+    <div class="menu">
+        <a href="#">Categories</a>
+        <a href="#">Brands</a>
+        <a href="#">Luxe</a>
+        <a href="#">Nykaa Fashion</a>
+        <a href="#">Beauty Advice</a>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search on Nykaa">
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="actions">
+        <button class="signin-btn">Sign in</button>
+        <i class="fa-solid fa-bag-shopping"></i>
+    </div>
+    
+
+</div>
+
+<!-- CATEGORY BAR -->
+<div class="category-bar">
+    <a href="#">Makeup</a>
+    <a href="#">Skin</a>
+    <a href="#">Hair</a>
+    <a href="#">Appliances</a>
+    <a href="#">Bath & Body</a>
+    <a href="#">Natural</a>
+    <a href="#">Mom & Baby</a>
+    <a href="#">Health & Wellness</a>
+    <a href="#">Men</a>
+    <a href="#">Fragrance</a>
+    <a href="#">Lingerie & Accessories</a>
+    <span class="offers">OFFERS</span>
+</div>
+<div class="discount">
+  <img src="https://images-static.nykaa.com/uploads/d2a744d2-a722-4149-91b6-49dae9b91f0c.gif" alt="">
+</div>
+<h2 class="section-title">Top-To-Toe Treats</h2>
+
+<div class="cards">
+
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images-static.nykaa.com/uploads/1b526a64-61fd-4bcf-b492-737945e9d2c8.jpg?tr=cm-pad_resize,w-450" alt="">
+        </div>
+        <h3>Bestselling Lipsticks</h3>
+        <p>Under ₹399</p>
+    </div>
+
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images-static.nykaa.com/uploads/3bf933d7-818b-4eb1-bdba-5e8b0d80143e.jpg?tr=cm-pad_resize,w-450" alt="">
+        </div>
+        <h3>Eyeshadows</h3>
+        <p>Under ₹499</p>
+    </div>
+
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images-static.nykaa.com/uploads/5109c5d0-416d-4f82-b7b1-e4efcdfbde8d.jpg?tr=cm-pad_resize,w-450" alt="">
+        </div>
+        <h3>Up To 40% Off</h3>
+        <p>On Face Wash</p>
+    </div>
+
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images-static.nykaa.com/uploads/5543fae2-62ed-4acd-a105-9bd82c02b3ca.jpg?tr=cm-pad_resize,w-450" alt="">
+        </div>
+        <h3>Up To 40% Off</h3>
+        <p>On Shampoos</p>
+    </div>
+
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images-static.nykaa.com/uploads/b03e5de0-6250-40fb-9313-ac17d5a78887.jpg?tr=cm-pad_resize,w-450" alt="">
+        </div>
+        <h3>Body Lotions</h3>
+        <p>Under ₹499</p>
+    </div>
+    <div class="card">
+        <div class="card-img">
+            <img src="https://images-static.nykaa.com/uploads/622f0dc1-cd37-4cf1-a46a-d19c3ff3a51e.jpg?tr=cm-pad_resize,w-450" alt="">
+        </div>h
+        <h3>Body Lotions</h3>
+        <p>Under ₹499</p>
+    </div>
+
+</div>
+
+
+<!-- OFFER ZONE HERO -->
+<div class="banner">
+    <img src="https://images-static.nykaa.com/uploads/2ce82be4-2f01-4f51-b428-8f02b189af38.jpg" alt="Offer Zone">
+</div>
+
+<!-- BIG PROMO BANNER -->
+<div class="banner">
+    <img src="https://images-static.nykaa.com/uploads/3b5f1cf7-1275-45b8-bdb8-71275680258b.jpg" alt="Beauty Bonanza">
+</div>
+<div class="image">
+    <img src="https://images-static.nykaa.com/uploads/df8cea9f-65a9-479e-bc36-9dba008cb01f.jpg?tr=cm-pad_resize,w-1800" alt="">
+    <div class="image-container">
+        <img src="https://images-static.nykaa.com/uploads/f1b5e72b-9753-4424-ad84-6bccaa472004.jpg?tr=cm-pad_resize,w-750" alt="">
+        <img src="https://images-static.nykaa.com/uploads/f35b5e01-75ae-496b-99b3-4222ece98d1c.jpg?tr=cm-pad_resize,w-750" alt="">
+        <img src="https://images-static.nykaa.com/uploads/5c37c709-47dd-4efc-81e7-70e8e7dbc7a3.jpg?tr=cm-pad_resize,w-750" alt="">
+    </div>
+</div>
+<div>
+  <img src="https://images-static.nykaa.com/uploads/2e8a4f1e-7700-4ac0-960c-0aea1f523f9d.jpg?tr=cm-pad_resize,w-225" alt="">
+  <img src="https://images-static.nykaa.com/uploads/ce83bd9c-dabb-41a3-b663-5da2240c9e57.jpg?tr=cm-pad_resize,w-225" alt="">
+  <img src="https://images-static.nykaa.com/uploads/43928e1c-2ceb-4f7d-9241-dfb0b1b485f5.jpg?tr=cm-pad_resize,w-225" alt="">
+  <img src="https://images-static.nykaa.com/uploads/af181f22-cee9-4b9e-9a14-f5e9fc7db4ff.jpg?tr=cm-pad_resize,w-225" alt="">
+  <img src="https://images-static.nykaa.com/uploads/c5f0fd58-54c5-4902-b502-e4a361d555f2.jpg?tr=cm-pad_resize,w-225" alt="">
+</div>
+<div>
+  <div>
+    <img src="https://images-static.nykaa.com/uploads/ac8f8bcb-ee10-4b9b-94e0-b8c681c23fbb.jpg?tr=cm-pad_resize,w-1800" alt="">
+  </div>
+  <div class="offer-card">
+    <img src="https://images-static.nykaa.com/uploads/a929c4bb-927c-4eb2-96fb-1beace2fe70e.jpg?tr=cm-pad_resize,w-750" alt="">
+    <img src="https://images-static.nykaa.com/uploads/b4be8215-aaec-4249-87d4-ccf676fa5fdf.jpg?tr=cm-pad_resize,w-750" alt="">
+    <img src="https://images-static.nykaa.com/uploads/d3891448-12f5-4d72-a07d-3d1a83550881.jpg?tr=cm-pad_resize,w-750" alt="">
+    <img src="https://images-static.nykaa.com/uploads/224632e6-f2ea-4bd3-9ea3-c793c674de5f.jpg?tr=cm-pad_resize,w-750" alt="">
+  </div>
+  <div class="skincare"> 
+    <img src="https://images-static.nykaa.com/uploads/e4aebf8f-c572-420a-84e7-190278674933.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/77e472a0-592c-4290-bc4d-b078bab7cbd4.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/83b67ae0-c382-411c-b3e5-86828eed65be.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/aa45dd2a-18be-4c19-95ad-cba2dd9376ee.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/6725b217-0b16-4137-b081-5b45ca03133b.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/9e5a9304-3960-4779-8c01-44b8285c1bec.jpg?tr=cm-pad_resize,w-225" alt="">
+  </div>
+</div>
+<div>
+  <div>
+  <img src="https://images-static.nykaa.com/uploads/eb157685-3e1d-469c-acf7-2915ec2837fa.jpg?tr=cm-pad_resize,w-1800" alt="">
+  </div>
+  <div class="bag">
+    <img src="https://images-static.nykaa.com/uploads/e17bc971-ef3a-40b6-be73-64bb899b0c5a.jpg?tr=cm-pad_resize,w-750" alt="">
+    <img src="https://images-static.nykaa.com/uploads/eb033305-9ffb-4d69-b640-90500a1445b0.jpg?tr=cm-pad_resize,w-750" alt="">
+    <img src="https://images-static.nykaa.com/uploads/d3891448-12f5-4d72-a07d-3d1a83550881.jpg?tr=cm-pad_resize,w-750" alt="">
+  </div>
+  <div class="appliances">
+    <img src="https://images-static.nykaa.com/uploads/fe967029-a7e4-4231-a8c3-93f3a3c65395.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/e57684ea-e807-4972-94e2-10137b527238.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/84494a90-d088-4e67-89ce-f50c5800a0c0.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/61c23f74-684a-4cad-94ff-bdf6ca8be113.jpg?tr=cm-pad_resize,w-225" alt="">
+    <img src="https://images-static.nykaa.com/uploads/1a36aac6-969a-42ac-ac64-9f4568c1642a.jpg?tr=cm-pad_resize,w-225" alt="">
+  </div>
+</div>
+<div class="save">
+  <img src="https://images-static.nykaa.com/uploads/06212e9e-81d8-4422-8299-24f10efb7e2a.jpg?tr=cm-pad_resize,w-1800" alt="">
+</div>
+<div class="footer-strip">
+
+    <!-- LEFT -->
+    <div class="footer-box">
+      <div class="footer-title">
+        <i class="fa-regular fa-envelope"></i>
+        Get special discount on your inbox
+      </div>
+
+      <div class="email-box">
+        <input type="email" placeholder="Your Email">
+        <button>SEND</button>
+      </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="footer-box center">
+      <div class="footer-title">
+        <i class="fa-solid fa-mobile-screen"></i>
+        EXPERIENCE THE NYKAA MOBILE APP
+      </div>
+
+      <div class="app-buttons">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg">
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-box right">
+      <div class="footer-title">
+        <i class="fa-solid fa-phone"></i>
+        FOR ANY HELP, YOU MAY CALL US AT
+      </div>
+
+      <div class="phone">1800-267-4444</div>
+      <div class="time">(All days, 8 AM to 10 PM)</div>
+    </div>
+
+  </div>
+  <footer class="footer">
+  <div class="footer-container">
+
+    <!-- COLUMN 1 -->
+    <div class="footer-column">
+      <div class="logo">NYKAA</div>
+      <ul>
+        <li>Who are we?</li>
+        <li>Careers</li>
+        <li>Authenticity</li>
+        <li>Press</li>
+        <li>Testimonials</li>
+        <li>Nykaa CSR</li>
+        <li>Sustainability</li>
+        <li>Responsible Disclosure</li>
+        <li>Investor Relations</li>
+        <li>Link to Smart ODR</li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 2 -->
+    <div class="footer-column">
+      <h3>Help</h3>
+      <ul>
+        <li>Contact Us</li>
+        <li>Frequently asked questions</li>
+        <li>Store Locator</li>
+        <li>Cancellation & Return</li>
+        <li>Shipping & Delivery</li>
+        <li>Sell on Nykaa</li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 3 -->
+    <div class="footer-column">
+      <h3>Inspire Me</h3>
+      <ul>
+        <li>Beauty Book</li>
+        <li>Games Board</li>
+        <li>Buying Guides</li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 4 -->
+    <div class="footer-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Offer Zone</li>
+        <li>New Launches</li>
+        <li>Nykaa Man</li>
+        <li>Nykaa Fashion</li>
+        <li>Nykaa Pro</li>
+        <li>Sitemap</li>
+      </ul>
+    </div>
+
+    <!-- COLUMN 5 -->
+    <div class="footer-column">
+      <h3>Top Categories</h3>
+      <ul>
+        <li>Makeup</li>
+        <li>Skin</li>
+        <li>Hair</li>
+        <li>Bath & Body</li>
+        <li>Appliances</li>
+        <li>Mom and Baby</li>
+        <li>Health & Wellness</li>
+        <li>Fragrance</li>
+        <li>Natural</li>
+        <li>Luxe</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+<div class="info-row">
+  <div class="info-box">
+    <div class="info-icon"><i class="fa-solid fa-truck"></i></div>
+    <div>
+      <h4>FREE SHIPPING</h4>
+      <p>On Orders Above ₹299</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <div class="info-icon"><i class="fa-solid fa-rotate-left"></i></div>
+    <div>
+      <h4>EASY RETURNS</h4>
+      <p>15-Day Return Policy</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <div class="info-icon"><i class="fa-solid fa-certificate"></i></div>
+    <div>
+      <h4>100% AUTHENTIC</h4>
+      <p>Products Sourced Directly</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <div class="info-icon"><i class="fa-solid fa-tag"></i></div>
+    <div>
+      <h4>1900+ BRANDS</h4>
+      <p>1.2 Lakh+ Products</p>
+    </div>
+  </div>
+
+  <div class="social">
+    <p>Show us some love ❤️ on social media</p>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-facebook"></i>
+    <i class="fa-brands fa-youtube"></i>
+    <i class="fa-brands fa-twitter"></i>
+    <i class="fa-brands fa-pinterest"></i>
+  </div>
+</div>
+
+<!-- POLICY BAR -->
+<div class="policy-bar">
+  <div class="policy-links">
+    <a href="#">Terms & Conditions</a>
+    <a href="#">Shipping Policy</a>
+    <a href="#">Cancellation Policy</a>
+    <a href="#">Privacy Policy</a>
+  </div>
+  <p>© 2025 NYKAA E-RETAIL LIMITED. All Rights Reserved.</p>
+</div>
+
+<!-- POPULAR LINKS -->
+<div class="popular">
+  <h4>Popular Links</h4>
+  Lipstick, Highlighter, Hair Serum, Concealer, Face Mask, Biotique, Lip Gloss, Perfume For Women, Facial Kit, BB Cream,
+  Victoria Secret, Love Beauty And Planet Shampoo, Eyeliner, Hair Mask, Face Wash For Oily Skin, Ordinary, Toner,
+  Eyeshadow Palette, Cleanser, Mascara, L’Oreal Professional, Hair Extensions, Olay Cream, Lip Tint, Under Eye Cream,
+  Wax Strips, Sunscreen For Face, Foundation, Olaplex, Body Mist, Night Cream, Facewash, Nyx, Cetaphil Face Wash,
+  Neutrogena Sunscreen, Pears Soap, Face Serum
+</div>
+
+<!-- CHAT -->
+<div class="chat">
+  <i class="fa-solid fa-headset"></i>
+  <span>How may we help you</span>
+</div>
+  
+
+
+
+
+
+</body>
+</html>
